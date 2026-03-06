@@ -1,0 +1,24 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "QA automation challenge frontend using Playwright and Cucumber",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cross-env HEADLESS=false cucumber-js",
+    "test:auth": "cucumber-js features/authentication.feature",
+    "test:cart": "cucumber-js features/cart.feature",
+    "test:checkout": "cucumber-js features/checkout.feature"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@playwright/test": "^1.58.2",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
