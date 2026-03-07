@@ -8,7 +8,8 @@
     "test:headed": "cross-env HEADLESS=false cucumber-js",
     "test:auth": "cucumber-js features/authentication.feature",
     "test:cart": "cucumber-js features/cart.feature",
-    "test:checkout": "cucumber-js features/checkout.feature"
+    "test:checkout": "cucumber-js features/checkout.feature",
+    "test:demo": "cross-env HEADLESS=false SLOW_MO_MS=700 cucumber-js"
   },
   "keywords": [],
   "author": "",

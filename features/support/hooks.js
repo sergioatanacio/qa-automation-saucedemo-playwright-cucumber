@@ -18,7 +18,10 @@ setDefaultTimeout(config.defaultTimeoutMs);
 BeforeAll(async function () {
   fs.mkdirSync(path.resolve("reports"), { recursive: true });
   fs.mkdirSync(path.resolve("reports", "screenshots"), { recursive: true });
-  browser = await chromium.launch({ headless: config.headless });
+  browser = await chromium.launch({
+    headless: config.headless,
+    slowMo: config.slowMoMs
+  });
 });
 
 Before(async function () {
@@ -48,4 +51,3 @@ AfterAll(async function () {
     await browser.close();
   }
 });
-

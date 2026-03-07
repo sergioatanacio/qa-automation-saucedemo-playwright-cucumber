@@ -31,6 +31,11 @@ npm test
 npm run test:headed
 ```
 
+- Ejecutar visible y lento (demo paso a paso):
+```bash
+npm run test:demo
+```
+
 - Por feature:
 ```bash
 npm run test:auth
@@ -71,4 +76,3 @@ Se aplico **Page Object Model** para separar:
 - Localizadores y acciones de UI (pages).
 - Flujo de negocio (steps).
 - Configuracion y ciclo de vida (hooks/world).
-
