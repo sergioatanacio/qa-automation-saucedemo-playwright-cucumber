@@ -1,12 +1,11 @@
-Feature: Cart management
-  As an authenticated customer
-  I want to add products to my cart
-  So that I can review my selections before checkout
+Feature: Gestion del carrito
+  Como cliente autenticado
+  Quiero agregar productos a mi carrito
+  Para revisar mi seleccion antes del checkout
 
-  Scenario: Add one product to cart and view it in cart
-    Given I am logged in as "standard_user" with password "secret_sauce"
-    When I add product "Sauce Labs Backpack" to the cart
-    Then the cart badge should show "1"
-    When I open the shopping cart
-    Then I should see product "Sauce Labs Backpack" in the cart
-
+  Scenario: Agregar un producto al carrito y visualizarlo
+    Given inicio sesion como "standard_user" con contrasena "secret_sauce"
+    When agrego el producto "Sauce Labs Backpack" al carrito
+    Then el indicador del carrito debe mostrar "1"
+    When abro el carrito de compras
+    Then debo ver el producto "Sauce Labs Backpack" en el carrito

@@ -1,20 +1,19 @@
-Feature: User authentication on Sauce Demo
-  As a Sauce Demo customer
-  I want to authenticate with my account
-  So that I can access product inventory
+Feature: Autenticacion de usuarios en Sauce Demo
+  Como cliente de Sauce Demo
+  Quiero autenticarme con mi cuenta
+  Para poder acceder al inventario de productos
 
-  Scenario: Login with valid credentials
-    Given I am on the Sauce Demo login page
-    When I login with username "standard_user" and password "secret_sauce"
-    Then I should be redirected to the products page
+  Scenario: Inicio de sesion con credenciales validas
+    Given estoy en la pagina de login de Sauce Demo
+    When inicio sesion con usuario "standard_user" y contrasena "secret_sauce"
+    Then debo ser redirigido a la pagina de productos
 
-  Scenario: Login with invalid credentials
-    Given I am on the Sauce Demo login page
-    When I login with username "standard_user" and password "invalid_password"
-    Then I should see login error "Epic sadface: Username and password do not match any user in this service"
+  Scenario: Inicio de sesion con credenciales invalidas
+    Given estoy en la pagina de login de Sauce Demo
+    When inicio sesion con usuario "standard_user" y contrasena "invalid_password"
+    Then debo ver el error de login "Epic sadface: Username and password do not match any user in this service"
 
-  Scenario: Login with a locked user
-    Given I am on the Sauce Demo login page
-    When I login with username "locked_out_user" and password "secret_sauce"
-    Then I should see login error "Epic sadface: Sorry, this user has been locked out."
-
+  Scenario: Inicio de sesion con un usuario bloqueado
+    Given estoy en la pagina de login de Sauce Demo
+    When inicio sesion con usuario "locked_out_user" y contrasena "secret_sauce"
+    Then debo ver el error de login "Epic sadface: Sorry, this user has been locked out."

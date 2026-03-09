@@ -1,14 +1,13 @@
-Feature: Checkout flow
-  As an authenticated customer
-  I want to complete my purchase
-  So that I can confirm my order
+Feature: Flujo de checkout
+  Como cliente autenticado
+  Quiero completar mi compra
+  Para confirmar mi pedido
 
-  Scenario: Complete checkout successfully
-    Given I am logged in as "standard_user" with password "secret_sauce"
-    And I add product "Sauce Labs Backpack" to the cart
-    And I open the shopping cart
-    When I proceed to checkout
-    And I provide checkout information firstName "QA" lastName "Automation" zipCode "110111"
-    And I finish the purchase
-    Then I should see checkout confirmation title "Thank you for your order!"
-
+  Scenario: Completar el checkout correctamente
+    Given inicio sesion como "standard_user" con contrasena "secret_sauce"
+    And agrego el producto "Sauce Labs Backpack" al carrito
+    And abro el carrito de compras
+    When continúo al checkout
+    And ingreso los datos del checkout nombre "QA" apellido "Automation" codigoPostal "110111"
+    And finalizo la compra
+    Then debo ver el titulo de confirmacion del checkout "Thank you for your order!"
